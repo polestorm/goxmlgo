@@ -66,6 +66,9 @@ kolumnę „Stan” w `docs/roadmap.md`.
 - repozytorium `github.com/polestorm/goxmlgo` (publiczne od 2026-11-26; tagi wydań podpisane); commit i push tylko na prośbę właściciela.
 
 Zasady:
+- **reguły wspólne rodziny go*go** są w globalnym `~/.claude/CLAUDE.md` (sekcja „Układ repozytoriów go*go”
+  oraz sekcje o atrybucji commitów, tagach, języku kodu, porównaniach i fuzzingu) i nie są tu powtarzane; ten
+  plik podaje tylko to, co własne dla projektu, oraz odstępstwa, które mają pierwszeństwo;
 - **czysty rodowód** (`docs/provenance.md`): piszemy z rekomendacji W3C. Nie czytaj, nie kopiuj i nie przenoś kodu
   innych parserów, pisarzy i bibliotek drzew XML (libxml2, expat, Xerces, Saxon, lxml, etree, quick-xml i podobnych,
   także pisanych w Go). Wolno uruchamiać je jako czarną skrzynkę. `encoding/xml` z biblioteki standardowej wolno
@@ -78,17 +81,7 @@ Zasady:
   w XML, zła nazwa, niezadeklarowany prefiks, niezamknięty element to błąd ze stałym kodem, nie „naprawa”;
 - **powtarzalność**: żadnej iteracji po mapie w drodze do wyniku, żadnego czasu ani losowości w wyniku; ten sam
   ciąg wywołań daje te same bajty na każdym systemie;
-- **porównania z innymi** (`encoding/xml` i każdy inny kandydat): wsad publiczny albo generowany deterministycznie,
-  narzędzie pomiaru w repozytorium, metoda w `docs/methodology.md`, surowy wynik w `docs/results/`; liczba bez
-  odsyłacza nie trafia do README;
-- **fuzzing** (`docs/fuzzing.md`): kampanie na Synology przez wspólną kolejkę, na Macu najwyżej w nocy na zasilaniu;
-  lokalnie tylko krótki przebieg sprawdzający poprawkę (≤ 2 min, `-parallel 2`). W poleceniach dla podagentów
-  przekazuj tę regułę wprost;
-- **żadnych danych prywatnych w repozytorium**: korpus to dokumenty syntetyczne i publiczne zestawy testowe;
-- nazwy plików, pakietów i identyfikatorów po angielsku; komentarze dokumentacyjne publicznego API, `README.md`,
-  `docs/provenance.md` i `docs/methodology.md` po angielsku (pokazuje je pkg.go.dev albo prowadzi do nich README);
-  komentarze wewnętrzne, ADR, plan, wymagania i pomiary po polsku; komunikaty biblioteki po angielsku, ze stałym
-  kodem do tłumaczenia przez wywołującego;
-- każda decyzja = plik w `docs/adr/`; pytania bez decyzji w `docs/adr/open-questions.md`;
-- liczby są datowane i podpisane sposobem pomiaru;
-- opisy commitów po angielsku; przed commitem muszą przechodzić `gofmt`, `go vet ./...` i `go test ./...`.
+- **porównania z innymi** (`encoding/xml` i każdy inny kandydat): metoda w `docs/methodology.md`, surowy wynik
+  w `docs/results/`;
+- **fuzzing**: opis kampanii i wyniki w `docs/fuzzing.md`;
+- **żadnych danych prywatnych w repozytorium**: korpus to dokumenty syntetyczne i publiczne zestawy testowe.
