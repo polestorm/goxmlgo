@@ -68,8 +68,10 @@ Against `encoding/xml` itself, reading token by token: goxmlgo reads the same tw
 
 ## Status
 
-Version 0.5.0. The API may still change before 1.0. What is left before 1.0 is a 24-hour fuzzing campaign and the move of the first consumers
-([docs/roadmap.md](docs/roadmap.md), [docs/CHANGELOG.md](docs/CHANGELOG.md)). Requires Go 1.26 or newer.
+Version 0.5.0. The API may still change before 1.0. What is left before 1.0 is the move of the first consumers
+([docs/roadmap.md](docs/roadmap.md), [docs/CHANGELOG.md](docs/CHANGELOG.md)). Fuzzing of the current code (commit `2c8bb62`):
+24 core-hours for each of the four fuzzers, 8 hours of wall-clock time, 7.87 billion executions, no failures
+([docs/fuzzing.md](docs/fuzzing.md), in Polish). Requires Go 1.26 or newer.
 
 ## Packages
 
