@@ -192,3 +192,5 @@ func (r *Reader) Reset(src io.Reader, opts Options)
 func (r *Reader) Skip() error
 
 func (r *Reader) UnparsedEntity(name string) bool
+
+func (r *Reader) UnparsedEntityURI(name string) (systemID, publicID string, ok bool)

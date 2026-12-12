@@ -25,7 +25,9 @@ Beyond `Next`:
 - `Token.Namespaces` and `NamespaceScope` give the namespace declarations and the namespaces in scope to code that
   sees only tokens; `TokenReader` is the interface of such a stream;
 - `Declaration` returns the XML declaration and the encoding of the input;
-- `Limits.MaxElements` bounds the number of elements, for callers that build something for each.
+- `Limits.MaxElements` bounds the number of elements, for callers that build something for each;
+- `Notations`, `UnparsedEntity` and `UnparsedEntityURI` give what the internal subset declares: the notations,
+  and for an unparsed entity its system and public identifiers as written (nothing is read from them).
 
 The slices of a token (`Attrs`, `Namespaces`, `Data`) are valid until the next `Next` or `Skip`; its strings may
 be kept.

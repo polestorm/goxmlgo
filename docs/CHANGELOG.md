@@ -2,6 +2,21 @@
 
 All release tags of this repository are signed (`git tag -s`); check one with `git tag -v vX.Y.Z`.
 
+## v0.6.0 (2026-12-12)
+
+One addition to `xmlreader`; nothing else changes.
+
+- New: `Reader.UnparsedEntityURI(name)` returns the system and public identifiers of an unparsed general entity
+  (an external entity declared with `NDATA`), as written in the declaration: the system identifier is not
+  resolved against a base URI, and the public identifier is empty when the declaration has none. For a parsed
+  entity, a parameter entity and an unknown name it reports `ok == false`. The first declaration of a name
+  counts, as in `UnparsedEntity`. It is what the XSLT 1.0 function `unparsed-entity-uri()` needs
+  (`docs/adr/0009-unparsed-entity-uri.md`).
+- The token stream and the errors are those of v0.5.0. A document without entity declarations pays nothing for
+  the addition; each entity declaration keeps two more strings.
+- New: `docs/test-log.md`, the log of releases, fuzzing campaigns and test runs. The fuzzing campaign recorded
+  for v0.5.0 was run on the code before this change and does not cover v0.6.0.
+
 ## v0.5.0 (2026-11-27)
 
 Hardening. The API is that of v0.4.0 with two additions and one change in `xmltree`, listed below.

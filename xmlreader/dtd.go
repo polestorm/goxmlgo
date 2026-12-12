@@ -10,11 +10,15 @@ import (
 // to, czego rekomendacja wymaga od procesora bez walidacji (5.1): encje wewnętrzne, wartości domyślne i typy
 // atrybutów oraz notacje. Podzbioru zewnętrznego i encji zewnętrznych nigdy nie czyta.
 
+// systemID i publicID to identyfikatory encji zewnętrznej dokładnie w postaci z deklaracji (bez rozwijania względem
+// adresu bazowego); czytnik ich nie używa, podaje je tylko Reader.UnparsedEntityURI.
 type entity struct {
 	name     string
 	value    []byte
 	external bool
 	ndata    string
+	systemID string
+	publicID string
 }
 
 type attDecl struct {
@@ -546,10 +550,12 @@ func (r *Reader) entityDecl() error {
 		}
 		e.value = v
 	} else {
-		if _, _, _, _, err := r.externalID(false); err != nil {
+		pub, sys, _, _, err := r.externalID(false)
+		if err != nil {
 			return err
 		}
 		e.external = true
+		e.systemID, e.publicID = sys, pub
 		if !pe {
 			sp, err := r.declSpace()
 			if err != nil {

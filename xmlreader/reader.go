@@ -498,6 +498,21 @@ func (r *Reader) UnparsedEntity(name string) bool {
 	return e != nil && e.ndata != ""
 }
 
+// UnparsedEntityURI returns the system and public identifiers of a declared unparsed general entity, that is an
+// external entity declared with NDATA (for the XSLT function unparsed-entity-uri). The identifiers are given as
+// written in the declaration: the system identifier is not resolved against a base URI, and publicID is empty
+// when the declaration has no PUBLIC part. ok is false for a parsed entity (internal, or external without NDATA),
+// for a parameter entity and for a name that is not declared. As with UnparsedEntity, the first declaration of a
+// name is the one that counts, and only the declarations the reader has read so far are known: all of them once the
+// token of the document type declaration has been returned.
+func (r *Reader) UnparsedEntityURI(name string) (systemID, publicID string, ok bool) {
+	e := r.dtd.general[name]
+	if e == nil || e.ndata == "" {
+		return "", "", false
+	}
+	return e.systemID, e.publicID, true
+}
+
 // ---- pozycje i błędy ----
 
 func (r *Reader) position() (int, int) {

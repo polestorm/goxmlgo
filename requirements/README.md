@@ -5,7 +5,7 @@ test `TestRequirementsCovered` sprawdza pokrycie w obie strony.
 
 | Prefiks | Plik | Zakres | Etap | Status |
 |---|---|---|---|---|
-| `XML` | `xml.md` | czytnik: dobra forma, przestrzenie nazw, pozycje, DOCTYPE, limity (001…018 z `goxsdgo`), rozszerzenia (019…) | 1, 2 | 001…018 przyjęte (etap 1); 019…029 przyjęte (etap 2); 030, 031 przyjęte (etap 4) |
+| `XML` | `xml.md` | czytnik: dobra forma, przestrzenie nazw, pozycje, DOCTYPE, limity (001…018 z `goxsdgo`), rozszerzenia (019…) | 1, 2 | 001…018 przyjęte (etap 1); 019…029 przyjęte (etap 2); 030, 031 przyjęte (etap 4); 032 przyjęte (2026-12-12, v0.6.0) |
 | `CH` | `chars.md` | klasy znaków XML 1.0 | 1, 2 | 001, 003, 004 przyjęte (etap 1); 002, 005 szkic |
 | `WR` | `writer.md` | pisarz: wywołania, tokeny, escapowanie, przestrzenie nazw, dobra forma wyjścia, kody | 3 | 001…018 przyjęte (etap 3); 019, 020 przyjęte (etap 4) |
 | `TR` | `tree.md` | drzewo: budowa, poddrzewo ze strumienia, zmiany, zapis, źródło tokenów, limit | 4 | 001…015 przyjęte (etap 4) |

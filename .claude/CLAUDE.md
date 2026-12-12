@@ -54,8 +54,10 @@ kolumnę „Stan” w `docs/roadmap.md`.
   (`docs/adr/0005-writer.md`); dowody w `docs/testing.md`; etap 4 (drzewo `xmltree`) tego samego dnia
   (`docs/adr/0006-tree.md`); v0.3.0 wydane; v0.4.0 wydane; testy wrogich danych i limit `MaxNamespaces`
   w `docs/adr/0007-hostile-inputs.md`; etap 5 wydany jako v0.5.0 2026-11-27 (`docs/adr/0008-hardening.md`; Go 1.26, układ
-  repozytorium jak w rodzinie, testy repozytorium w `internal/project`); **następny krok**: import wyniku kampanii
-  fuzzingu 24 h z Synology (K5), potem etap 6 (konsumenci, w ich sesjach);
+  repozytorium jak w rodzinie, testy repozytorium w `internal/project`); kampania 24 h rdzenia na `2c8bb62` (kod
+  v0.5.0) zapisana 2026-12-04; v0.6.0 z 2026-12-12 dodaje `Reader.UnparsedEntityURI` dla `goxsltgo`
+  (`docs/adr/0009-unparsed-entity-uri.md`); **następny krok**: kampania fuzzingu dla v0.6.0 (zmiana czytnika
+  wyzerowała licznik K5; dziennik `docs/test-log.md`), potem etap 6 (konsumenci, w ich sesjach);
 - pytania 1–3 są rozstrzygnięte (ADR 0002: repozytorium publiczne od v0.1.0, deklaracje przestrzeni nazw
   w tokenie, zapis powrotny zachowuje treść, nie bajty), więc etapy 0–2 nie mają blokad decyzyjnych; pozostałe
   pytania (`docs/adr/open-questions.md`) rozstrzygamy w etapach, z rekomendacją;

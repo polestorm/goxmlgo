@@ -15,6 +15,11 @@ Szacunki z 2026-11-26, w godzinach pracy z asystentem. Kryteria zakończenia ca�
 
 Rozmiar docelowy: 6–8 tys. linii kodu bez testów (czytnik i klasy znaków ok. 2,9 tys. już istnieją).
 
+## Wydania poza etapami
+
+- **v0.6.0** (2026-12-12): `Reader.UnparsedEntityURI` dla `goxsltgo` (funkcja `unparsed-entity-uri()` z XSLT 1.0;
+  ADR 0009, wymaganie XML-032). Zmiana kodu czytnika zeruje licznik K5: kampania fuzzingu dla v0.6.0 do zlecenia.
+
 ## Kolejność i bramki
 
 - repozytorium jest publiczne od v0.1.0 (ADR 0002), bo publiczne `goxsdgo` nie może zależeć od modułu
