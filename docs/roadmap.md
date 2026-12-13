@@ -18,7 +18,8 @@ Rozmiar docelowy: 6–8 tys. linii kodu bez testów (czytnik i klasy znaków ok.
 ## Wydania poza etapami
 
 - **v0.6.0** (2026-12-12): `Reader.UnparsedEntityURI` dla `goxsltgo` (funkcja `unparsed-entity-uri()` z XSLT 1.0;
-  ADR 0009, wymaganie XML-032). Zmiana kodu czytnika zeruje licznik K5: kampania fuzzingu dla v0.6.0 do zlecenia.
+  ADR 0009, wymaganie XML-032). Zmiana kodu czytnika wyzerowała licznik K5; kampania 24 h rdzenia na
+  `0d026e0` przeszła bez błędu 2026-12-13 (`test-log.md`).
 
 ## Kolejność i bramki
 

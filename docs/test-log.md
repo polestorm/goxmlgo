@@ -23,6 +23,21 @@ since v0.5.0: the reader keeps the system and public identifiers of external ent
 That run was a check of the change, not a campaign. Total for v0.6.0: 0.03 core-hours, longest run 1 minute.
 A full campaign for this version has not been run yet.
 
+Campaign on the release commit `0d026e0`, recorded 2026-12-13. Station: Mac mini M5 Pro (darwin/arm64, 15 cores),
+the four fuzzers at the same time, binaries built with coverage instrumentation, seeds including the W3C XML
+Conformance suite.
+
+| Fuzzer | Station | From–to | Wall clock | Processes | Core-hours | Executions | New inputs | Failures |
+|---|---|---|---|---|---|---|---|---|
+| `FuzzReader` (`./xmlreader`) | M5 Pro | 2026-12-13 02:41–10:41 | 8 h | 3 | 24 | 1 778 667 946 | 931 | none |
+| `FuzzTree` (`./xmltree`) | M5 Pro | 2026-12-13 02:41–10:41 | 8 h | 3 | 24 | 1 471 412 418 | 1 916 | none |
+| `FuzzRoundTrip` (`./xmlwriter`) | M5 Pro | 2026-12-13 02:41–10:41 | 8 h | 3 | 24 | 1 997 177 426 | 865 | none |
+| `FuzzWriter` (`./xmlwriter`) | M5 Pro | 2026-12-13 02:41–10:41 | 8 h | 3 | 24 | 2 129 418 022 | 1 282 | none |
+
+Total for v0.6.0 after this campaign: 24 core-hours for each fuzzer (96 in all), longest run 8 hours of
+wall-clock time, 7 376 675 812 executions, no failures. The new inputs were coverage inputs in the cache of the
+campaign; none was a failure, so nothing was added to `testdata/fuzz`.
+
 ### Test corpora
 
 | Date | Commit | Corpus | Result | Raw result |

@@ -69,11 +69,10 @@ Against `encoding/xml` itself, reading token by token: goxmlgo reads the same tw
 ## Status
 
 Version 0.6.0. The API may still change before 1.0. What is left before 1.0 is the move of the first consumers
-([docs/roadmap.md](docs/roadmap.md), [docs/CHANGELOG.md](docs/CHANGELOG.md)). Fuzzing: v0.6.0 changed the reader
-(it keeps the identifiers of external entities), so its own count starts again: so far one 60-second check of
-`FuzzReader`, 2.67 million executions, no failures. The code before that change (commit `2c8bb62`, the code of
-v0.5.0) had 24 core-hours for each of the four fuzzers, 8 hours of wall-clock time, 7.87 billion executions, no
-failures ([docs/test-log.md](docs/test-log.md); [docs/fuzzing.md](docs/fuzzing.md), in Polish). Requires Go 1.26
+([docs/roadmap.md](docs/roadmap.md), [docs/CHANGELOG.md](docs/CHANGELOG.md)). Fuzzing of the
+current code (commit `0d026e0`, v0.6.0): 24 core-hours for each of the four fuzzers, 8 hours of wall-clock time,
+7.38 billion executions, no failures ([docs/test-log.md](docs/test-log.md); [docs/fuzzing.md](docs/fuzzing.md),
+in Polish). Requires Go 1.26
 or newer.
 
 ## Packages

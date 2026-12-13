@@ -83,6 +83,10 @@ niezmiennik, leży w `tree/<pakiet>/testdata/fuzz/<Fuzzer>/` i wraca do repozyto
 | 2026-12-04 02:53 | `2c8bb62` | Mac mini M5 Pro (darwin/arm64, 15 rdzeni), kolejka `~/fuzz/queue.sh`, 3 procesy na fuzzer, cztery fuzzery jednocześnie, 24 h rdzenia | `FuzzRoundTrip` (./xmlwriter) | 8h0m0s | 2168148563 | ok |
 | 2026-12-04 02:53 | `2c8bb62` | Mac mini M5 Pro (darwin/arm64, 15 rdzeni), kolejka `~/fuzz/queue.sh`, 3 procesy na fuzzer, cztery fuzzery jednocześnie, 24 h rdzenia | `FuzzWriter` (./xmlwriter) | 8h0m0s | 2273944977 | ok |
 | 2026-12-12 | `54cba80` (zmiany: `UnparsedEntityURI`, stan wydany jako v0.6.0) | Mac (Apple M4, 10 rdzeni), darwin/arm64, lokalnie, 2 procesy | `FuzzReader` (./xmlreader) | 1m0s | 2673973 | ok; przebieg sprawdzający zmianę, nie liczy się do K5. Kampania `2c8bb62` nie obejmuje v0.6.0 (zmiana kodu czytnika); nowa do zlecenia po commicie wydania |
+| 2026-12-13 02:41 | `0d026e0` (v0.6.0) | Mac mini M5 Pro (darwin/arm64, 15 rdzeni), kolejka `~/fuzz/queue.sh`, 3 procesy na fuzzer, cztery fuzzery jednocześnie, 24 h rdzenia; ziarna startowe z zestawem W3C XML Conformance | `FuzzReader` (./xmlreader) | 8h0m0s | 1778667946 | ok |
+| 2026-12-13 02:41 | `0d026e0` (v0.6.0) | Mac mini M5 Pro (darwin/arm64, 15 rdzeni), kolejka `~/fuzz/queue.sh`, 3 procesy na fuzzer, cztery fuzzery jednocześnie, 24 h rdzenia; ziarna startowe z zestawem W3C XML Conformance | `FuzzTree` (./xmltree) | 8h0m0s | 1471412418 | ok |
+| 2026-12-13 02:41 | `0d026e0` (v0.6.0) | Mac mini M5 Pro (darwin/arm64, 15 rdzeni), kolejka `~/fuzz/queue.sh`, 3 procesy na fuzzer, cztery fuzzery jednocześnie, 24 h rdzenia; ziarna startowe z zestawem W3C XML Conformance | `FuzzRoundTrip` (./xmlwriter) | 8h0m0s | 1997177426 | ok |
+| 2026-12-13 02:41 | `0d026e0` (v0.6.0) | Mac mini M5 Pro (darwin/arm64, 15 rdzeni), kolejka `~/fuzz/queue.sh`, 3 procesy na fuzzer, cztery fuzzery jednocześnie, 24 h rdzenia; ziarna startowe z zestawem W3C XML Conformance | `FuzzWriter` (./xmlwriter) | 8h0m0s | 2129418022 | ok |
 
 ## Znalezione błędy
 
